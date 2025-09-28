@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Stripe Checkout Sample</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <section>
+    <div class="product">
+      <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10" fill="#556cd6" />
+      </svg>
+      <div class="description">
+        <h3>Starter Plan</h3>
+        <h5>40 kr/månad</h5>
+      </div>
+    </div>
+    <form action="/create-checkout-session" method="POST">
+      <input type="hidden" name="lookup_key" value="starter_plan" />
+      <button id="checkout-and-portal-button" type="submit">Prenumerera</button>
+    </form>
+  </section>
+</body>
+</html>
